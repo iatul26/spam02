@@ -178,7 +178,7 @@ The app includes dummy SMS examples like:
 - Does not block SMS (only detects & alerts)
     
 ---
-## 🔮 Future Improvements
+## 🔮 Possible Improvements
 
 - 🚫 Auto-blocking spam messages
     
